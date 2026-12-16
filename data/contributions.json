@@ -1,7 +1,7 @@
 {
  "user": "mustafatungur1",
- "total": 3275,
- "current_streak": 13,
+ "total": 3284,
+ "current_streak": 14,
  "longest_streak": 25,
  "days": [
   {
@@ -1836,6 +1836,11 @@
   },
   {
    "date": "2026-12-15",
+   "level": 1,
+   "count": 9
+  },
+  {
+   "date": "2026-12-16",
    "level": 0,
    "count": 0
   }
